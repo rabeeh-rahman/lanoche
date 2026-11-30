@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LA NOCHE — Specialty Coffee &amp; Nocturnal Roastery</title>
+
+  <!-- SEO & Social Meta -->
+  <meta name="description"
+    content="La Noche is an artisanal nocturnal specialty coffee sanctuary and roastery. Crafted for the night, brewed for the soul. Featuring private lounges, live match screenings, and acoustic music.">
+  <meta property="og:title" content="LA NOCHE — Specialty Coffee &amp; Nocturnal Roastery">
+  <meta property="og:description"
+    content="A nocturnal sanctuary for the discerning palate. Slow-poured single origins, warm amber shadows, private rooms, and football match screenings.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Leaflet CSS for Dark Mode Interactive Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Page Loader Stylesheet -->
+  <link rel="stylesheet" href="css/loader.css">
+
+  <!-- Hero Section Stylesheet -->
+  <link rel="stylesheet" href="css/hero.css?v=1">
+
+  <!-- Favicon: La Noche Official Logo -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+</head>
+
+<body>
+
+  <!-- =====================================================================
+       PAGE LOADER — Coffee Theme Intro Screen
+       ===================================================================== -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-wordmark">
+        <span class="loader-char">L</span><span class="loader-char">A</span>
+        <span class="loader-space"> </span>
+        <span class="loader-char">N</span><span class="loader-char">O</span><span class="loader-char">C</span><span
+          class="loader-char">H</span><span class="loader-char">E</span>
+      </div>
+      <p class="loader-tagline">Coffee</p>
+      <div class="loader-line"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       STICKY HEADER & NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <!-- Brand Logo & Wordmark Lockup -->
+      <a href="#hero" class="header-brand" aria-label="La Noche Home">
+        <div class="brand-logo-wrap">
+          <img src="images/logo.png" alt="La Noche Coffee Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text-col">
+          <span class="brand-wordmark">LA NOCHE</span>
+          <span class="brand-subtext"> Coffee </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="#story" class="nav-link">Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#facilities" class="nav-link">Facilities</a>
+
+        <a href="#journal" class="nav-link">Journal</a>
+        <a href="#visit" class="nav-link">Visit Us</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- WhatsApp Concierge Pill -->
+        <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20inquire%20about%20visiting%20tonight."
+          target="_blank" rel="noopener noreferrer" class="btn-whatsapp-pill magnetic-btn"
+          aria-label="Direct WhatsApp Concierge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.476-.15-.676.15s-.777.98-.952 1.18c-.176.201-.351.226-.652.075s-1.27-.468-2.42-1.493c-.895-.798-1.5-1.784-1.675-2.085s-.019-.464.132-.614c.135-.135.301-.351.451-.527.151-.176.201-.301.301-.501s.05-.376-.025-.527c-.075-.15-.676-1.629-.927-2.231-.244-.587-.492-.507-.676-.516l-.576-.01c-.2 0-.527.075-.802.376s-1.053 1.028-1.053 2.508 1.078 2.909 1.229 3.11c.15.2 2.122 3.24 5.141 4.544.718.311 1.278.497 1.715.636.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.429.251-.702.251-1.303.176-1.429-.076-.126-.276-.201-.577-.351z" />
+          </svg>
+          <span>WhatsApp Us</span>
+        </a>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <!-- Mobile Drawer Brand Header -->
+    <div class="mobile-drawer-brand">
+      <div class="brand-logo-wrap">
+        <img src="images/logo.png" alt="La Noche Coffee Logo" class="brand-logo-img">
+      </div>
+      <div class="brand-text-col">
+        <span class="brand-wordmark" style="font-size: 1.45rem;">LA NOCHE</span>
+        <span class="brand-subtext">Café &bull; Roastery</span>
+      </div>
+    </div>
+
+    <div class="mobile-nav-links">
+      <a href="#hero" class="mobile-nav-link" onclick="closeMobileMenu()">Home <span>&rarr;</span></a>
+      <a href="#story" class="mobile-nav-link" onclick="closeMobileMenu()">Our Story <span>&rarr;</span></a>
+      <a href="#menu" class="mobile-nav-link" onclick="closeMobileMenu()">Curated Menu <span>&rarr;</span></a>
+      <a href="#facilities" class="mobile-nav-link" onclick="closeMobileMenu()">The Facilities <span>&rarr;</span></a>
+      <a href="#journal" class="mobile-nav-link" onclick="closeMobileMenu()">Journal <span>&rarr;</span></a>
+      <a href="#visit" class="mobile-nav-link" onclick="closeMobileMenu()">Location &amp; Hours <span>&rarr;</span></a>
+    </div>
+    <div class="mobile-nav-footer">
+      <div>
+        <p
+          style="font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: #B86B35; margin-bottom: 4px;">
+          NOCTURNAL HOURS</p>
+        <p style="font-family: var(--font-serif); font-size: 1.1rem; color: #F7F4EF;">Daily: 6:00 PM – 12:00 AM</p>
+      </div>
+      <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%20Concierge" target="_blank" rel="noopener noreferrer"
+        class="btn btn-whatsapp-solid" style="width: 100%;">
+        Direct WhatsApp Concierge
+      </a>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       HERO SECTION — Sleek Modern Dark-Editorial Split Layout
+       ====================================================================== -->
+  <section class="hero-split-section" id="hero">
+    <!-- ── LEFT: Text panel ─────────────────────────────────── -->
+    <div class="hero-text-panel">
+      <!-- Eyebrow label -->
+      <div class="hero-eyebrow">
+        <span>6:00 PM &ndash; 12:00 AM</span>
+      </div>
+
+      <!-- Main H1 headline -->
+      <h1 class="hero-title">LA NOCHE</h1>
+
+      <!-- Body paragraph -->
+      <p class="hero-description">
+        We roast small batches with rich, unhurried depth so every cup is meant to be savored slowly.
+
+        <!-- Actions Group -->
+      <div class="hero-actions-group">
+        <a href="#menu" class="hero-btn-primary magnetic-btn">
+          <span>Explore the Menu</span>
+        </a>
+        <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20table."
+          target="_blank" rel="noopener noreferrer" class="hero-action-ghost">
+          <span>Reserve via WhatsApp</span>
+          <span class="action-arrow">&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Minimalist Discover Link -->
+      <a href="#story" class="hero-scroll-discover" aria-label="Discover La Noche">
+        <span>Discover</span>
+        <span class="arrow">&darr;</span>
+      </a>
+    </div>
+
+    <!-- ── RIGHT: Static Hero Media + Seamless Gradient Feather ─ -->
+    <div class="hero-media-panel">
+      <img src="images/hero.jpg" alt="La Noche Specialty Coffee Atmosphere" class="hero-main-img" loading="eager">
+      <!-- Seamless feather gradient melting image into dark left panel -->
+      <div class="hero-feather-left"></div>
+      <!-- Subtle perimeter vignette -->
+      <div class="hero-vignette"></div>
+      <!-- Warm ambient backlight glow -->
+      <div class="hero-ambient-glow"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       OUR STORY & PHILOSOPHY (EDITORIAL SPLIT LAYOUT)
+       ====================================================================== -->
+  <section class="section story-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <!-- Story Narrative Column -->
+        <div class="story-narrative reveal-fade-up">
+          <span class="label-caps">Our Philosophy</span>
+          <h2 class="heading-1" style="color: var(--color-charcoal); margin: 0.8rem 0 1.5rem;">
+            Born in the Quiet Night
+          </h2>
+
+          <p class="story-lead">
+            Coffee was never intended to be rushed on a morning commute. In the stillness of the nocturnal hours, every
+            delicate note reveals its true character.
+          </p>
+
+          <blockquote class="quote-editorial">
+            "We roast specifically for late-night appreciation—calibrating acidity into velvet sweetness and turning
+            coffee into a slow ritual of connection."
+          </blockquote>
+
+          <div class="story-columns text-editorial">
+            <p>
+              <strong>La Noche</strong> is built for the night—open every evening from 6:00 PM to 12:00 AM
+              as a calm, stylish space to unwind after dark. We serve a wide range of coffees, lattes, teas, and
+              signature drinks, along with imported tea powders from around the world and our own freshly made
+              chocolates and biscuits.
+            </p>
+            <p>
+              Whether you want to relax in our open courtyard and rooftop, spend time with family and friends in a
+              private room with AC and TV, catch football matches, news, and shows on the projector over coffee and
+              food, or even get your car washed with La Noche car care while you stop by, everything is designed around
+              a welcoming night atmosphere where you can simply enjoy your time.
+            </p>
+          </div>
+
+          <!-- Key Craft Metrics -->
+          <div class="story-stats-grid">
+            <div class="stat-item">
+              <span class="stat-value">6 Hrs</span>
+              <p class="stat-label">Every Night</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <p class="stat-label">Imported Teas</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">3 in 1</span>
+              <p class="stat-label">Cafe,Live Screen & Car Wash</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Asymmetric Composition -->
+        <div class="story-visual-column reveal-fade-up">
+          <!-- Main Image: Roasted Coffee Beans & Precision Extraction -->
+          <div class="story-image-main-wrap">
+            <img src="images/entrance.png" alt="La Noche coffee shop entrance" loading="lazy">
+          </div>
+
+          <!-- Secondary Overlapping Image: Café Interior Ambiance -->
+          <div class="story-image-secondary-wrap">
+            <img src="images/coffee_2.JPG" alt="La Noche specialty coffee" loading="lazy">
+          </div>
+
+          <!-- Experience Heritage Badge with Brand Seal -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       CURATED COFFEE & PRODUCTS SHOWCASE (MENU)
+       ====================================================================== -->
+  <section class="section section-dark menu-section" id="menu">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center reveal-fade-up">
+        <span class="label-caps label-caps-light">Made For Those Staying Up</span>
+        <h2 class="heading-1" style="color: var(--color-parchment); margin-top: 0.75rem;">
+          Drinks, Sweets &amp; Night Bites
+        </h2>
+        <p class="subtitle subtitle-light" style="max-width: 620px; margin: 1rem auto 0;">
+          Whether you're stopping in for a slow-poured coffee, a comforting cup of tea, chilled
+          drink, or freshly crafted chocolates and biscuits, our menu brings comfort to every late-night gathering.
+          Settle in with friends, enjoy the night breeze, and let every flavor match the calm rhythm of the evening.
+        </p>
+      </div>
+
+      <!-- Menu Controls Row: Category Filters + Layout Mode Switcher -->
+      <div class="menu-controls-row reveal-fade-up">
+        <div class="menu-filter-bar">
+          <button class="menu-filter-btn is-active" data-filter="all">All Items</button>
+          <button class="menu-filter-btn" data-filter="coffee">Coffee</button>
+          <button class="menu-filter-btn" data-filter="cold">Cold</button>
+          <button class="menu-filter-btn" data-filter="hot">Hot</button>
+          <button class="menu-filter-btn" data-filter="mojito">Mojito</button>
+          <button class="menu-filter-btn" data-filter="smoothie">Smoothie</button>
+          <button class="menu-filter-btn" data-filter="dessert">Dessert</button>
+          <button class="menu-filter-btn" data-filter="signature">Signature</button>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <!-- View Mode Toggle: Grid vs Tasting Reel -->
+          <div class="menu-view-mode-toggle" aria-label="Layout view mode">
+            <button class="view-mode-btn is-active" data-mode="grid">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              <span>Grid</span>
+            </button>
+            <button class="view-mode-btn" data-mode="reel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="7" y1="5" x2="7" y2="19"></line>
+                <line x1="17" y1="5" x2="17" y2="19"></line>
+              </svg>
+              <span>Tasting Reel</span>
+            </button>
+          </div>
+
+          <!-- Reel Left/Right Navigation Arrows -->
+          <div class="reel-nav-arrows">
+            <button class="reel-arrow-btn reel-prev-btn" aria-label="Scroll reel left">&larr;</button>
+            <button class="reel-arrow-btn reel-next-btn" aria-label="Scroll reel right">&rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="menu-grid stagger-parent">
+
+        <!-- 1. Cold Coffee -->
+        <article class="menu-card stagger-item" data-category="coffee cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/cold_coffee.jpg" alt="Cold Coffee" loading="lazy">
+            <span class="menu-badge badge-signature">Night Steep</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Cold Coffee</h3>
+            </div>
+            <p class="menu-item-notes">
+              Signature slow-steeped chilled coffee with a crisp, silky body, exceptionally low acidity, and lingering notes of dark cacao and roasted hazelnut.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Slow Steeped</span>
+                <span class="flavor-tag">Dark Cacao</span>
+                <span class="flavor-tag">Silky Smooth</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Cold Coffee', 'Coffee', 'Signature slow-steeped chilled coffee with a crisp, silky body, exceptionally low acidity, and lingering notes of dark cacao and roasted hazelnut.', 'images/drinks/cold_coffee.jpg', 'Calibrated 18-hour cold water extraction yielding intense sweetness and velvet texture.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Iced Latte -->
+        <article class="menu-card stagger-item" data-category="coffee cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_latte.jpg" alt="Iced Latte" loading="lazy">
+            <span class="menu-badge">House Classic</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Latte</h3>
+            </div>
+            <p class="menu-item-notes">
+              A balanced double shot of La Noche espresso poured gently over chilled organic fresh milk and crystalline ice cubes. Clean, velvety, and refreshing.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Double Shot</span>
+                <span class="flavor-tag">Velvet Milk</span>
+                <span class="flavor-tag">Balanced</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Latte', 'Coffee', 'A balanced double shot of La Noche espresso poured gently over chilled organic fresh milk and crystalline ice cubes.', 'images/drinks/iced_latte.jpg', 'Crafted with our signature night roast espresso and fresh local organic dairy.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Iced Macchiato -->
+        <article class="menu-card stagger-item" data-category="coffee cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_macchiato.jpg" alt="Iced Macchiato" loading="lazy">
+            <span class="menu-badge">Bold Layered</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Macchiato</h3>
+            </div>
+            <p class="menu-item-notes">
+              Distinctive layered beauty of cold textured milk gently marked by freshly pulled rich espresso and aromatic golden crema.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Layered Crema</span>
+                <span class="flavor-tag">Bold Roast</span>
+                <span class="flavor-tag">Caramel</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Macchiato', 'Coffee', 'Distinctive layered beauty of cold textured milk gently marked by freshly pulled rich espresso and aromatic golden crema.', 'images/drinks/iced_macchiato.jpg', 'Freshly pulled double shot gently floated over silky cold milk.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Iced Matcha -->
+        <article class="menu-card stagger-item" data-category="cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_matcha.PNG" alt="Iced Matcha" loading="lazy">
+            <span class="menu-badge badge-signature">Ceremonial Grade</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Matcha</h3>
+            </div>
+            <p class="menu-item-notes">
+              Stone-ground ceremonial Uji matcha whisked fresh to order and layered over silky iced whole milk with delicate umami sweetness.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Ceremonial Uji</span>
+                <span class="flavor-tag">Umami Sweet</span>
+                <span class="flavor-tag">Silky</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Matcha', 'Specialty', 'Stone-ground ceremonial Uji matcha whisked fresh to order and layered over silky iced whole milk with delicate umami sweetness.', 'images/drinks/iced_matcha.PNG', 'First-harvest ceremonial green tea from Kyoto, Japan, hand-whisked to order.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Iced Mocha -->
+        <article class="menu-card stagger-item" data-category="coffee cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_mocha.jpg" alt="Iced Mocha" loading="lazy">
+            <span class="menu-badge">Artisan Cacao</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Mocha</h3>
+            </div>
+            <p class="menu-item-notes">
+              Harmonious blend of rich Venezuelan dark chocolate ganache melted into double espresso and poured over chilled milk. Bittersweet and velvety.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Dark Chocolate</span>
+                <span class="flavor-tag">Espresso</span>
+                <span class="flavor-tag">Velvety</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Mocha', 'Coffee', 'Harmonious blend of rich Venezuelan dark chocolate ganache melted into double espresso and poured over chilled milk.', 'images/drinks/iced_mocha.jpg', '72% single-origin Venezuelan dark chocolate melted with double espresso.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Iced Pistachio Latte -->
+        <article class="menu-card stagger-item" data-category="coffee cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/Iced_Pistachio_Latte.jpg" alt="Iced Pistachio Latte" loading="lazy">
+            <span class="menu-badge badge-signature">Night Signature</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Pistachio Latte</h3>
+            </div>
+            <p class="menu-item-notes">
+              Roasted Sicilian Bronte pistachio cream blended with chilled espresso and velvet milk, finished with crushed roasted nuts.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Bronte Pistachio</span>
+                <span class="flavor-tag">Nutty Cream</span>
+                <span class="flavor-tag">Signature</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Pistachio Latte', 'Signature', 'Roasted Sicilian Bronte pistachio cream blended with chilled espresso and velvet milk, finished with crushed roasted nuts.', 'images/drinks/Iced_Pistachio_Latte.jpg', 'Pure Bronte pistachio praline paired with our signature night roast.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Iced Spanish Latte -->
+        <article class="menu-card stagger-item" data-category="coffee cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_spanish_latte.jpg" alt="Iced Spanish Latte" loading="lazy">
+            <span class="menu-badge">Favorite</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Spanish Latte</h3>
+            </div>
+            <p class="menu-item-notes">
+              Smooth espresso over caramelized sweetened condensed milk and cold micro-foamed milk for the quintessential late-night treat.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Sweet Cream</span>
+                <span class="flavor-tag">Rich Espresso</span>
+                <span class="flavor-tag">Smooth</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Spanish Latte', 'Signature', 'Smooth espresso over caramelized sweetened condensed milk and cold micro-foamed milk for the quintessential late-night treat.', 'images/drinks/iced_spanish_latte.jpg', 'Rich caramel notes from sweetened condensed cream balanced by intense espresso.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Nitro Cold Brew -->
+        <article class="menu-card stagger-item" data-category="coffee cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/nitro_cold_brew.jpg" alt="Nitro Cold Brew" loading="lazy">
+            <span class="menu-badge badge-signature">On Tap</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Nitro Cold Brew</h3>
+            </div>
+            <p class="menu-item-notes">
+              Nitrogen-infused cold brew poured on tap with a cascading waterfall effect, stout-like velvety head, and natural sweetness without dairy.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Cascading Pour</span>
+                <span class="flavor-tag">Stout Head</span>
+                <span class="flavor-tag">Ultra Smooth</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Nitro Cold Brew', 'Coffee', 'Nitrogen-infused cold brew poured on tap with a cascading waterfall effect, stout-like velvety head, and natural sweetness without dairy.', 'images/drinks/nitro_cold_brew.jpg', 'Charged with micro-bubbles on tap at 3°C, offering a naturally sweet, velvet mouthfeel.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. Iced Americano -->
+        <article class="menu-card stagger-item" data-category="coffee cold hot">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_americano.PNG" alt="Iced Americano" loading="lazy">
+            <span class="menu-badge">Classic Bold</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Americano</h3>
+            </div>
+            <p class="menu-item-notes">
+              Double shot of rich espresso pulled directly over chilled mountain spring water and clear ice (also available hot). Clean, crisp, and robust.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Double Shot</span>
+                <span class="flavor-tag">Spring Water</span>
+                <span class="flavor-tag">Clean Crisp</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Americano', 'Coffee', 'Double shot of rich espresso pulled directly over chilled mountain spring water and clear ice (also available hot). Clean, crisp, and robust.', 'images/drinks/iced_americano.PNG', 'Calibrated extraction highlighting dark chocolate and toasted almond notes.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Iced Espresso -->
+        <article class="menu-card stagger-item" data-category="coffee cold hot">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_espresso.jpg" alt="Iced Espresso" loading="lazy">
+            <span class="menu-badge">Pure Extraction</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Espresso</h3>
+            </div>
+            <p class="menu-item-notes">
+              Intense double ristretto flash-chilled to lock in delicate floral aromatics, deep caramel sweetness, and a thick golden crema (also served hot).
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Double Ristretto</span>
+                <span class="flavor-tag">Flash Chilled</span>
+                <span class="flavor-tag">Deep Crema</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Espresso', 'Coffee', 'Intense double ristretto flash-chilled to lock in delicate floral aromatics, deep caramel sweetness, and a thick golden crema (also served hot).', 'images/drinks/iced_espresso.jpg', 'High-pressure 9-bar extraction rapidly chilled to prevent oxidation.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. Iced Chocolate -->
+        <article class="menu-card stagger-item" data-category="cold hot signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_chocolate.jpg" alt="Iced Chocolate" loading="lazy">
+            <span class="menu-badge">Pure Ganache</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Chocolate</h3>
+            </div>
+            <p class="menu-item-notes">
+              Single-origin 70% molten chocolate ganache shaken over chilled whole milk (or served hot &amp; steaming) with a fine dusting of Belgian cocoa.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">70% Belgian Dark</span>
+                <span class="flavor-tag">Creamy Milk</span>
+                <span class="flavor-tag">Luscious</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Chocolate', 'Chocolate', 'Single-origin 70% molten chocolate ganache shaken over chilled whole milk (or served hot & steaming) with a fine dusting of Belgian cocoa.', 'images/drinks/iced_chocolate.jpg', 'Pure cocoa butter chocolate melted gently and chilled with organic whole milk.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. Black Tea -->
+        <article class="menu-card stagger-item" data-category="hot">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/black_tea.jpg" alt="Black Tea" loading="lazy">
+            <span class="menu-badge">Single Estate</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Black Tea</h3>
+            </div>
+            <p class="menu-item-notes">
+              Premium full-leaf Ceylon black tea steeped hot to perfection, revealing rich copper tones, amber malt warmth, and a clean, comforting finish.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Full Leaf</span>
+                <span class="flavor-tag">Amber Infusion</span>
+                <span class="flavor-tag">Malt Notes</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Black Tea', 'Hot Drinks', 'Premium full-leaf Ceylon black tea steeped hot to perfection, revealing rich copper tones, amber malt warmth, and a clean, comforting finish.', 'images/drinks/black_tea.jpg', 'Steeped with calibrated temperature water for optimal extraction without bitterness.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. Iced Hibiscus Tea -->
+        <article class="menu-card stagger-item" data-category="cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/iced_hibiscus_tea.PNG" alt="Iced Hibiscus Tea" loading="lazy">
+            <span class="menu-badge">Botanical Brew</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Iced Hibiscus Tea</h3>
+            </div>
+            <p class="menu-item-notes">
+              Cold-steeped whole organic hibiscus flowers with natural ruby color, tart berry notes, and a refreshing crisp herbal finish.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Cold Steeped</span>
+                <span class="flavor-tag">Ruby Blossom</span>
+                <span class="flavor-tag">Naturally Tart</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Iced Hibiscus Tea', 'Cold Drinks', 'Cold-steeped whole organic hibiscus flowers with natural ruby color, tart berry notes, and a refreshing crisp herbal finish.', 'images/drinks/iced_hibiscus_tea.PNG', 'Rich in natural antioxidants, steeped cold with sweet citrus essence.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14. Blue Lagoon Mojito -->
+        <article class="menu-card stagger-item" data-category="mojito cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/blue_lagoon_mojito.jpg" alt="Blue Lagoon Mojito" loading="lazy">
+            <span class="menu-badge badge-signature">Vibrant Fizz</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Blue Lagoon Mojito</h3>
+            </div>
+            <p class="menu-item-notes">
+              Vivid blue curacao citrus essence muddled with garden mint, fresh lime slices, and effervescent sparkling soda over ice.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Blue Curacao</span>
+                <span class="flavor-tag">Fresh Mint</span>
+                <span class="flavor-tag">Sparkling Citrus</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Blue Lagoon Mojito', 'Mojito', 'Vivid blue curacao citrus essence muddled with garden mint, fresh lime slices, and effervescent sparkling soda over ice.', 'images/drinks/blue_lagoon_mojito.jpg', 'Handcrafted with fresh mint leaves and sparkling mineral water.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15. Green Apple Mint Mojito -->
+        <article class="menu-card stagger-item" data-category="mojito cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/green_apple_mint_mojito.jpg" alt="Green Apple Mint Mojito" loading="lazy">
+            <span class="menu-badge">House Special</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Green Apple Mint Mojito</h3>
+            </div>
+            <p class="menu-item-notes">
+              Tart green Granny Smith apple nectar muddled with crushed spearmint, lime juice, and crisp bubbly sparkling soda.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Tart Green Apple</span>
+                <span class="flavor-tag">Spearmint</span>
+                <span class="flavor-tag">Effervescent</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Green Apple Mint Mojito', 'Mojito', 'Tart green Granny Smith apple nectar muddled with crushed spearmint, lime juice, and crisp bubbly sparkling soda.', 'images/drinks/green_apple_mint_mojito.jpg', 'Fresh green apple reduction paired with crushed garden mint.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 16. Hibiscus Mint Mojito -->
+        <article class="menu-card stagger-item" data-category="mojito cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/hibiscus_mint_mojito.PNG" alt="Hibiscus Mint Mojito" loading="lazy">
+            <span class="menu-badge">Floral Refresher</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Hibiscus Mint Mojito</h3>
+            </div>
+            <p class="menu-item-notes">
+              Deep crimson hibiscus infusion shaken with bruised mint, zesty lime wheels, and effervescent bubbles over crystal crushed ice.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Crimson Hibiscus</span>
+                <span class="flavor-tag">Cool Mint</span>
+                <span class="flavor-tag">Zesty Lime</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Hibiscus Mint Mojito', 'Mojito', 'Deep crimson hibiscus infusion shaken with bruised mint, zesty lime wheels, and effervescent bubbles over crystal crushed ice.', 'images/drinks/hibiscus_mint_mojito.PNG', 'Botanical hibiscus infusion combined with refreshing mojito elements.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 17. Passion Fruit Mint Mojito -->
+        <article class="menu-card stagger-item" data-category="mojito cold signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/passion_fruit_mint_mojito.jpg" alt="Passion Fruit Mint Mojito" loading="lazy">
+            <span class="menu-badge badge-signature">Tropical Bliss</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Passion Fruit Mint Mojito</h3>
+            </div>
+            <p class="menu-item-notes">
+              Exotic sun-ripened passion fruit seeds and puree muddled with garden mint, key lime, and sparkling soda.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Ripe Passionfruit</span>
+                <span class="flavor-tag">Garden Mint</span>
+                <span class="flavor-tag">Bubbly</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Passion Fruit Mint Mojito', 'Mojito', 'Exotic sun-ripened passion fruit seeds and puree muddled with garden mint, key lime, and sparkling soda.', 'images/drinks/passion_fruit_mint_mojito.jpg', 'Tropical passion fruit pulp shaken with fragrant mint and lime.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 18. Blueberry Smoothie -->
+        <article class="menu-card stagger-item" data-category="smoothie cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/blueberry_smoothie.PNG" alt="Blueberry Smoothie" loading="lazy">
+            <span class="menu-badge">Wild Berry</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Blueberry Smoothie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Lush wild blueberries blended into a thick velvety smoothie with organic yogurt and a hint of wildflower honey.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Wild Blueberry</span>
+                <span class="flavor-tag">Velvet Texture</span>
+                <span class="flavor-tag">Antioxidant</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Blueberry Smoothie', 'Smoothie', 'Lush wild blueberries blended into a thick velvety smoothie with organic yogurt and a hint of wildflower honey.', 'images/drinks/blueberry_smoothie.PNG', 'Blended frosty to order with whole wild blueberries.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 19. Peach Smoothie -->
+        <article class="menu-card stagger-item" data-category="smoothie cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/peach_smoothie.PNG" alt="Peach Smoothie" loading="lazy">
+            <span class="menu-badge">Golden Nectar</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Peach Smoothie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Sweet sun-kissed yellow peaches pureed frosty with delicate honeyed cream and ice for a rich, silky fruit escape.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Yellow Peach</span>
+                <span class="flavor-tag">Silky Cream</span>
+                <span class="flavor-tag">Honeyed</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Peach Smoothie', 'Smoothie', 'Sweet sun-kissed yellow peaches pureed frosty with delicate honeyed cream and ice for a rich, silky fruit escape.', 'images/drinks/peach_smoothie.PNG', 'Made with vine-ripened peaches blended silky and smooth.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 20. Lemon Smoothie -->
+        <article class="menu-card stagger-item" data-category="smoothie cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/lemon_smoothie.jpg" alt="Lemon Smoothie" loading="lazy">
+            <span class="menu-badge">Frost Citrus</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Lemon Smoothie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Fresh squeezed Mediterranean lemons blended frosty with cream and crushed ice for an electrifying sweet and tart balance.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Zesty Lemon</span>
+                <span class="flavor-tag">Frosty Ice</span>
+                <span class="flavor-tag">Sweet &amp; Tart</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Lemon Smoothie', 'Smoothie', 'Fresh squeezed Mediterranean lemons blended frosty with cream and crushed ice for an electrifying sweet and tart balance.', 'images/drinks/lemon_smoothie.jpg', 'Pure lemon juice blended into an icy, creamy night refresher.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 21. Orange Smoothie -->
+        <article class="menu-card stagger-item" data-category="smoothie cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/orange_smoothie.jpg" alt="Orange Smoothie" loading="lazy">
+            <span class="menu-badge">Valencia Frost</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Orange Smoothie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Sweet juicy Valencia oranges blended frosty with vanilla cream and ice for a smooth, refreshing creamsicle indulgence.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Valencia Orange</span>
+                <span class="flavor-tag">Vanilla Cream</span>
+                <span class="flavor-tag">Vibrant</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Orange Smoothie', 'Smoothie', 'Sweet juicy Valencia oranges blended frosty with vanilla cream and ice for a smooth, refreshing creamsicle indulgence.', 'images/drinks/orange_smoothie.jpg', 'Fresh citrus pulp blended with organic cream and ice.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 22. Raspberry Smoothie -->
+        <article class="menu-card stagger-item" data-category="smoothie cold">
+          <div class="menu-card-img-wrap">
+            <img src="images/drinks/raspberry_smoothie.jpg" alt="Raspberry Smoothie" loading="lazy">
+            <span class="menu-badge">Berry Velvet</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Raspberry Smoothie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Tart mountain raspberries pureed into an icy velvet smoothie with natural berry sweetness and a rich cream swirl.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Wild Raspberry</span>
+                <span class="flavor-tag">Tangy Velvet</span>
+                <span class="flavor-tag">Ruby Swirl</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Raspberry Smoothie', 'Smoothie', 'Tart mountain raspberries pureed into an icy velvet smoothie with natural berry sweetness and a rich cream swirl.', 'images/drinks/raspberry_smoothie.jpg', 'Fresh whole raspberries pureed with sweet cream and crushed ice.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 23. Chocolate Mousse -->
+        <article class="menu-card stagger-item" data-category="dessert signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/desserts/Chocolate_Mousse.PNG" alt="Chocolate Mousse" loading="lazy">
+            <span class="menu-badge badge-signature">In-House Made</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Chocolate Mousse</h3>
+            </div>
+            <p class="menu-item-notes">
+              Airy, cloud-like 70% dark Belgian chocolate mousse layered with delicate chocolate curls and dusted with sea salt cacao.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">70% Belgian Dark</span>
+                <span class="flavor-tag">Cloud Texture</span>
+                <span class="flavor-tag">Sea Salt Cacao</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Chocolate Mousse', 'Dessert', 'Airy, cloud-like 70% dark Belgian chocolate mousse layered with delicate chocolate curls and dusted with sea salt cacao.', 'images/desserts/Chocolate_Mousse.PNG', 'Handcrafted nightly with premium Belgian dark chocolate and French cream.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 24. Chocolate Cookie -->
+        <article class="menu-card stagger-item" data-category="dessert">
+          <div class="menu-card-img-wrap">
+            <img src="images/desserts/chocolate_cookie.jpg" alt="Chocolate Cookie" loading="lazy">
+            <span class="menu-badge">Baked Nightly</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Chocolate Cookie</h3>
+            </div>
+            <p class="menu-item-notes">
+              Freshly baked decadent double-chocolate cookie with crisp golden edges, gooey molten center, and flaky Maldon sea salt.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Molten Center</span>
+                <span class="flavor-tag">Crispy Edge</span>
+                <span class="flavor-tag">Maldon Salt</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Chocolate Cookie', 'Dessert', 'Freshly baked decadent double-chocolate cookie with crisp golden edges, gooey molten center, and flaky Maldon sea salt.', 'images/desserts/chocolate_cookie.jpg', 'Warm, freshly baked artisan cookie served straight from the oven.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 25. Tiramisu -->
+        <article class="menu-card stagger-item" data-category="dessert signature">
+          <div class="menu-card-img-wrap">
+            <img src="images/desserts/Tiramisu.PNG" alt="Tiramisu" loading="lazy">
+            <span class="menu-badge badge-signature">Night Classic</span>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-header">
+              <h3 class="menu-item-title">Tiramisu</h3>
+            </div>
+            <p class="menu-item-notes">
+              Authentic Italian recipe with espresso-soaked Savoiardi ladyfingers, velvety whipped mascarpone cream, and Dutch cacao.
+            </p>
+            <div class="menu-item-meta">
+              <div class="flavor-tags">
+                <span class="flavor-tag">Espresso Soaked</span>
+                <span class="flavor-tag">Mascarpone</span>
+                <span class="flavor-tag">Dutch Cacao</span>
+              </div>
+              <button class="menu-card-action-btn"
+                onclick="openItemModal('Tiramisu', 'Dessert', 'Authentic Italian recipe with espresso-soaked Savoiardi ladyfingers, velvety whipped mascarpone cream, and Dutch cacao.', 'images/desserts/Tiramisu.PNG', 'Infused with freshly extracted La Noche espresso and Italian mascarpone.')">
+                <span>Details</span> &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Show More / Show Less Toggle Button -->
+      <div class="menu-load-more-wrap">
+        <button id="menu-toggle-btn" class="menu-toggle-btn" aria-label="Toggle menu items count">
+          <span class="toggle-text">More</span>
+          <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       THE LA NOCHE EXPERIENCE & FACILITIES (INTERACTIVE TABS/CARDS)
+       ====================================================================== -->
+  <section class="section facilities-section" id="facilities">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center reveal-fade-up">
+        <span class="label-caps label-caps-light">Atmospheric Spaces</span>
+        <h2 class="heading-1" style="color: var(--color-parchment); margin-top: 0.75rem;">
+          The Four Realms of La Noche
+        </h2>
+        <p class="subtitle subtitle-light" style="max-width: 660px; margin: 1rem auto 0;">
+          From acoustically treated executive suites to thrilling football screenings and open-air starlit terraces,
+          choose your nocturnal sanctuary.
+        </p>
+      </div>
+
+      <!-- Facilities Display Mode Toggle -->
+      <div class="facilities-view-toggle reveal-fade-up">
+        <div class="menu-view-mode-toggle" aria-label="Facilities display mode">
+          <button class="facilities-mode-btn is-active" data-mode="tabs">Interactive Showcase</button>
+          <button class="facilities-mode-btn" data-mode="grid">All 4 Spaces Grid</button>
+        </div>
+      </div>
+
+      <!-- Facility Navigation Tabs -->
+      <div class="facilities-tabs-nav reveal-fade-up">
+        <button class="facility-tab-btn is-active" data-tab="private-rooms">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Private Rooms</span>
+        </button>
+
+        <button class="facility-tab-btn" data-tab="match-arena">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+            <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+            <polyline points="17 2 12 7 7 2"></polyline>
+          </svg>
+          <span>Live Match Arena</span>
+        </button>
+
+        <button class="facility-tab-btn" data-tab="music-lounge">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+          <span>Acoustic &amp; Vinyl Lounge</span>
+        </button>
+
+        <button class="facility-tab-btn" data-tab="patio-roastery">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+            <path
+              d="M12 2v8m0 4v8M4.93 4.93l5.66 5.66m2.82 2.82l5.66 5.66M2 12h8m4 0h8M4.93 19.07l5.66-5.66m2.82-2.82l5.66-5.66" />
+          </svg>
+          <span>Late-Night Patio &amp; Roastery</span>
+        </button>
+      </div>
+
+      <!-- Facility Panes Container -->
+      <div class="facility-pane-container">
+
+        <!-- Tab 1: Private Rooms -->
+        <div class="facility-pane is-active" data-pane="private-rooms">
+          <div class="facility-media-block">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85"
+              alt="Private soundproof study lounge at La Noche" loading="lazy">
+            <span class="facility-badge-corner">Quiet Sanctuary</span>
+          </div>
+          <div class="facility-info-block">
+            <span class="label-caps label-caps-light">Study &bull; Work &bull; Intimacy</span>
+            <h3 class="facility-title">Private Study Lounges</h3>
+            <p class="facility-description">
+              Engineered with sound-absorbing acoustic wood slats and double-glazed acoustics, our private rooms provide
+              an oasis of concentration. Designed for midnight founders, focused study sessions, and confidential board
+              meetings.
+            </p>
+            <div class="facility-features-list">
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Soundproof Acoustic Walls</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Gigabit Fiber Wi-Fi &amp; Plugs</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Tableside Concierge Service</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Capacities: 2 to 8 Guests</span>
+              </div>
+            </div>
+            <div class="facility-actions">
+              <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20Private%20Study%20Room."
+                target="_blank" rel="noopener noreferrer" class="btn btn-terracotta magnetic-btn">
+                <span>Reserve Room via WhatsApp</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Live Match Arena -->
+        <div class="facility-pane" data-pane="match-arena">
+          <div class="facility-media-block">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=85"
+              alt="Live Match Screening Arena with massive 4K display" loading="lazy">
+            <span class="facility-badge-corner">Ultra-HD 4K Laser</span>
+          </div>
+          <div class="facility-info-block">
+            <span class="label-caps label-caps-light">Stadium Energy &bull; Specialty Brews</span>
+            <h3 class="facility-title">Live Match Screening Arena</h3>
+            <p class="facility-description">
+              A high-definition sanctuary for passionate football fans. We broadcast Champions League, Premier League,
+              and major derbies on an immersive 180" 4K laser projection display paired with spatial Dolby Atmos
+              surround audio.
+            </p>
+            <div class="facility-features-list">
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>180" 4K Ultra-HD Laser Screen</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Dolby Atmos Spatial Sound</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Tiered Amphitheater Seating</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Curated Match Night Bites</span>
+              </div>
+            </div>
+            <div class="facility-actions">
+              <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20seats%20for%20the%20upcoming%20match%20screening."
+                target="_blank" rel="noopener noreferrer" class="btn btn-terracotta magnetic-btn">
+                <span>Reserve Match Seats via WhatsApp</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Acoustic & Music Lounge -->
+        <div class="facility-pane" data-pane="music-lounge">
+          <div class="facility-media-block">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=85"
+              alt="Acoustic and Vinyl Music Lounge with analog warmth" loading="lazy">
+            <span class="facility-badge-corner">Analog Soul</span>
+          </div>
+          <div class="facility-info-block">
+            <span class="label-caps label-caps-light">Vinyl Culture &bull; Live Sessions</span>
+            <h3 class="facility-title">Acoustic &amp; Vinyl Lounge</h3>
+            <p class="facility-description">
+              A sunken, velvet-draped listening lounge celebrating analog richness. Pick an original jazz or soul
+              pressing from our vinyl library played through tube amplifiers, or relax during our weekly candlelit
+              unplugged acoustic evenings.
+            </p>
+            <div class="facility-features-list">
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Audiophile Vinyl Turntable</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Weekly Live Acoustic Sets</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Warm Dimmable Amber Lighting</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Siphon &amp; Chemex Slow Flights</span>
+              </div>
+            </div>
+            <div class="facility-actions">
+              <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20inquire%20about%20the%20live%20acoustic%20music%20nights."
+                target="_blank" rel="noopener noreferrer" class="btn btn-terracotta magnetic-btn">
+                <span>Inquire About Music Nights</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Late-Night Patio & Roastery Bar -->
+        <div class="facility-pane" data-pane="patio-roastery">
+          <div class="facility-media-block">
+            <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1200&q=85"
+              alt="Open air evening patio with fire pits and olive trees" loading="lazy">
+            <span class="facility-badge-corner">Open Air &bull; Starlit</span>
+          </div>
+          <div class="facility-info-block">
+            <span class="label-caps label-caps-light">Starlit Courtyard &bull; Open Slow Bar</span>
+            <h3 class="facility-title">Late-Night Patio &amp; Roastery Bar</h3>
+            <p class="facility-description">
+              Bask under the night sky in our lush open courtyard. Flanked by illuminated ancient olive trees and
+              artisan fire pits, pull up a high stool at our outdoor roastery bar where our baristas roast fresh
+              micro-batches and demonstrate manual pour-over theater.
+            </p>
+            <div class="facility-features-list">
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Outdoor Artisan Fire Pits</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Live Siphon &amp; Manual Pour-Over Bar</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Year-round Climate Controlled</span>
+              </div>
+              <div class="facility-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Roaster-in-Residence Tastings</span>
+              </div>
+            </div>
+            <div class="facility-actions">
+              <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20table%20at%20the%20Late-Night%20Patio."
+                target="_blank" rel="noopener noreferrer" class="btn btn-terracotta magnetic-btn">
+                <span>Reserve Patio Table</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Facilities 4-Card Editorial Grid (Alternate View) -->
+      <div class="facilities-all-grid">
+        <!-- Card 1: Private Rooms -->
+        <article class="facility-moody-card">
+          <div class="facility-moody-card-media">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85"
+              alt="Private study rooms" loading="lazy">
+            <span class="facility-badge-corner">Quiet Sanctuary</span>
+          </div>
+          <div class="facility-moody-card-content">
+            <span class="label-caps label-caps-light" style="margin-bottom: 0.5rem;">Study &bull; Work &bull;
+              Focus</span>
+            <h3 style="font-size: 1.85rem; color: #FFFFFF; margin-bottom: 0.75rem;">
+              Private Study Lounges</h3>
+            <p style="font-size: 0.9rem; color: #D6D3D1; line-height: 1.7; margin-bottom: 1.5rem; flex-grow: 1;">
+              Sound-insulated private lounges with dimmable amber lighting, ergonomic seating, gigabit fiber Wi-Fi, and
+              personalized slow-bar service.
+            </p>
+            <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20Private%20Room."
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-light magnetic-btn" style="width: 100%;">
+              <span>Reserve Room via WhatsApp</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Live Match Arena -->
+        <article class="facility-moody-card">
+          <div class="facility-moody-card-media">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1200&q=85"
+              alt="Live Match Arena" loading="lazy">
+            <span class="facility-badge-corner">180" 4K Laser</span>
+          </div>
+          <div class="facility-moody-card-content">
+            <span class="label-caps label-caps-light" style="margin-bottom: 0.5rem;">Stadium Energy &bull;
+              Screening</span>
+            <h3 style="font-size: 1.85rem; color: #FFFFFF; margin-bottom: 0.75rem;">Live
+              Match Arena</h3>
+            <p style="font-size: 0.9rem; color: #D6D3D1; line-height: 1.7; margin-bottom: 1.5rem; flex-grow: 1;">
+              Dedicated viewing zone equipped with a massive ultra-HD 4K screen and Dolby Atmos surround sound for live
+              European football matches.
+            </p>
+            <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20Match%20Arena%20seats."
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-light magnetic-btn" style="width: 100%;">
+              <span>Reserve Seats via WhatsApp</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Acoustic & Music Lounge -->
+        <article class="facility-moody-card">
+          <div class="facility-moody-card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=85"
+              alt="Acoustic and Vinyl Lounge" loading="lazy">
+            <span class="facility-badge-corner">Analog Vinyl</span>
+          </div>
+          <div class="facility-moody-card-content">
+            <span class="label-caps label-caps-light" style="margin-bottom: 0.5rem;">Soul &bull; Jazz &bull;
+              Candlelight</span>
+            <h3 style="font-size: 1.85rem; color: #FFFFFF; margin-bottom: 0.75rem;">
+              Acoustic &amp; Vinyl Lounge</h3>
+            <p style="font-size: 0.9rem; color: #D6D3D1; line-height: 1.7; margin-bottom: 1.5rem; flex-grow: 1;">
+              Sunken listening room featuring vintage analog turntables, curated soul records, and weekly live acoustic
+              unplugged sessions.
+            </p>
+            <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20inquire%20about%20the%20Music%20Lounge."
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-light magnetic-btn" style="width: 100%;">
+              <span>Inquire Music Nights</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 4: Late-Night Patio & Roastery -->
+        <article class="facility-moody-card">
+          <div class="facility-moody-card-media">
+            <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1200&q=85"
+              alt="Late-Night Patio and Roastery" loading="lazy">
+            <span class="facility-badge-corner">Open Air &bull; Fire Pits</span>
+          </div>
+          <div class="facility-moody-card-content">
+            <span class="label-caps label-caps-light" style="margin-bottom: 0.5rem;">Starlit &bull; Slow Bar</span>
+            <h3 style="font-size: 1.85rem; color: #FFFFFF; margin-bottom: 0.75rem;">
+              Late-Night Patio &amp; Roastery</h3>
+            <p style="font-size: 0.9rem; color: #D6D3D1; line-height: 1.7; margin-bottom: 1.5rem; flex-grow: 1;">
+              Open-air terrace with illuminated olive trees, fire pits, and an open slow-bar counter where guests can
+              watch manual pour-overs in action.
+            </p>
+            <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20table%20at%20the%20Patio."
+              target="_blank" rel="noopener noreferrer" class="btn btn-outline-light magnetic-btn" style="width: 100%;">
+              <span>Reserve Patio via WhatsApp</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- ======================================================================
+       JOURNAL / EDITORIAL STORIES & NEWS
+       ====================================================================== -->
+  <section class="section journal-section" id="journal">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center reveal-fade-up">
+        <span class="label-caps">The Journal</span>
+        <h2 class="heading-1" style="color: var(--color-charcoal); margin-top: 0.75rem;">
+          Dispatches from the Roastery
+        </h2>
+        <p class="subtitle" style="max-width: 620px; margin: 1rem auto 0;">
+          Essays on roasting science, origin journeys, and the philosophy of late-night coffee culture.
+        </p>
+      </div>
+
+      <!-- Journal 3-Column Grid -->
+      <div class="journal-grid stagger-parent">
+
+        <!-- Article 1 -->
+        <article class="journal-card stagger-item">
+          <div class="journal-thumb-wrap">
+            <img src="https://images.unsplash.com/photo-1518832553480-cd0e625ed3e6?auto=format&fit=crop&w=800&q=85"
+              alt="Roasting drum in low light" loading="lazy">
+          </div>
+          <div class="journal-body">
+            <div class="journal-meta-top">
+              <span class="journal-category">Roasting Craft</span>
+              <span>6 Min Read &bull; Nov 18</span>
+            </div>
+            <h3 class="journal-title">The Anatomy of Night Roasting: Why Slower Development Transforms Acidity</h3>
+            <p class="journal-excerpt">
+              Exploring why lower charge temperatures and elongated Maillard phases create the signature rounded velvet
+              body essential for late-night coffee appreciation.
+            </p>
+            <a href="javascript:void(0)" class="link-editorial"
+              onclick="showToast('Article preview: Available in La Noche printed quarterly journal.')">
+              <span>Read Essay</span> &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="journal-card stagger-item">
+          <div class="journal-thumb-wrap">
+            <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=800&q=85"
+              alt="Coffee cultivation mountain terraces" loading="lazy">
+          </div>
+          <div class="journal-body">
+            <div class="journal-meta-top">
+              <span class="journal-category">Origin Odyssey</span>
+              <span>8 Min Read &bull; Nov 12</span>
+            </div>
+            <h3 class="journal-title">The Forgotten Terraces of Haraz: Rediscovering Ancient Mountain Heirloom Cultivars
+            </h3>
+            <p class="journal-excerpt">
+              A travel chronicle through Yemen's dramatic western highlands, where ancient terraced fields produce
+              peaberries with unprecedented fig and cardamom notes.
+            </p>
+            <a href="javascript:void(0)" class="link-editorial"
+              onclick="showToast('Article preview: Available in La Noche printed quarterly journal.')">
+              <span>Read Essay</span> &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="journal-card stagger-item">
+          <div class="journal-thumb-wrap">
+            <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=800&q=85"
+              alt="Ambient café corner late at night" loading="lazy">
+          </div>
+          <div class="journal-body">
+            <div class="journal-meta-top">
+              <span class="journal-category">Culture &amp; Ritual</span>
+              <span>5 Min Read &bull; Nov 05</span>
+            </div>
+            <h3 class="journal-title">The Midnight Ritual: Why Writers, Thinkers, and Founders Thrive Under Amber Light
+            </h3>
+            <p class="journal-excerpt">
+              An exploration of nocturnal psychology and how the calm atmosphere of late-night cafés cultivates our most
+              profound conversations and creative breakthroughs.
+            </p>
+            <a href="javascript:void(0)" class="link-editorial"
+              onclick="showToast('Article preview: Available in La Noche printed quarterly journal.')">
+              <span>Read Essay</span> &rarr;
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       LOCATION, HOURS & CONTACT (SPLIT FOOTER SECTION)
+       ====================================================================== -->
+  <section class="section visit-section" id="visit">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center reveal-fade-up">
+        <span class="label-caps label-caps-light">Sanctuary Details</span>
+        <h2 class="heading-1" style="color: var(--color-parchment); margin-top: 0.75rem;">
+          Visit La Noche
+        </h2>
+        <p class="subtitle subtitle-light" style="max-width: 600px; margin: 1rem auto 0;">
+          Centrally situated in the arts &amp; business district. Valet service available daily from 6:00 PM.
+        </p>
+      </div>
+
+      <!-- Split Layout: Information Card & Stylized Dark Map -->
+      <div class="visit-grid">
+
+        <!-- Left: Information Card -->
+        <div class="visit-info-card reveal-fade-up">
+          <div>
+            <span class="label-caps label-caps-light">Nocturnal Schedule</span>
+            <h3 class="heading-2" style="color: var(--color-parchment); margin-top: 0.5rem;">
+              Hours of Sanctuary
+            </h3>
+
+            <!-- Opening Hours Schedule -->
+            <div class="hours-schedule">
+              <div class="hours-row">
+                <span class="day">Daily / Seven Days</span>
+                <span class="time">6:00 PM – 12:00 AM</span>
+              </div>
+              <div class="hours-row">
+                <span class="day">Weekdays</span>
+                <span class="time">6:00 PM – 12:00 AM</span>
+              </div>
+              <div class="hours-row">
+                <span class="day">Weekends</span>
+                <span class="time">6:00 PM – 12:00 AM</span>
+              </div>
+            </div>
+
+            <!-- Details List -->
+            <div class="visit-details-list">
+              <div class="visit-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div>
+                  <strong style="color: #FFFFFF; display: block; margin-bottom: 2px;">Address</strong>
+                  <span>Al Danah District, Al Jubail 35514, Eastern Province</span>
+                </div>
+              </div>
+
+              <div class="visit-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path d="M5 18H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.19M15 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-3.19">
+                  </path>
+                  <circle cx="7" cy="17" r="2"></circle>
+                  <circle cx="17" cy="17" r="2"></circle>
+                </svg>
+                <div>
+                  <strong style="color: #FFFFFF; display: block; margin-bottom: 2px;">Valet &amp; Parking</strong>
+                  <span>Complimentary valet parking available at our main entrance from 6:00 PM nightly.</span>
+                </div>
+              </div>
+
+              <div class="visit-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                <div>
+                  <strong style="color: #FFFFFF; display: block; margin-bottom: 2px;">Direct Inquiries</strong>
+                  <span>+966 50 123 4567 &bull; concierge@lanochecoffee.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct WhatsApp Connect Box -->
+          <div class="direct-whatsapp-box">
+            <div>
+              <h4>Table &amp; Lounge Concierge</h4>
+              <p>Instant table reservations, room inquiries, or directions.</p>
+            </div>
+            <a href="https://wa.me/966501234567?text=Hello%20La%20Noche%2C%20I%20would%20like%20to%20reserve%20a%20table%20tonight."
+              target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-solid magnetic-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.476-.15-.676.15s-.777.98-.952 1.18c-.176.201-.351.226-.652.075s-1.27-.468-2.42-1.493c-.895-.798-1.5-1.784-1.675-2.085s-.019-.464.132-.614c.135-.135.301-.351.451-.527.151-.176.201-.301.301-.501s.05-.376-.025-.527c-.075-.15-.676-1.629-.927-2.231-.244-.587-.492-.507-.676-.516l-.576-.01c-.2 0-.527.075-.802.376s-1.053 1.028-1.053 2.508 1.078 2.909 1.229 3.11c.15.2 2.122 3.24 5.141 4.544.718.311 1.278.497 1.715.636.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.429.251-.702.251-1.303.176-1.429-.076-.126-.276-.201-.577-.351z" />
+              </svg>
+              <span>Chat Now</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Stylized Dark Map Container with Google Maps Embed Toggle -->
+        <div class="visit-map-card reveal-fade-up">
+          <!-- View Switcher -->
+          <div class="map-view-switcher">
+            <button class="map-switch-btn is-active" data-view="leaflet">Stylized Dark Map</button>
+            <button class="map-switch-btn" data-view="embed">Google Maps Embed</button>
+          </div>
+
+          <!-- Direct Google Maps Quick Badge -->
+          <a href="https://maps.app.goo.gl/QX2qGQZTz1Z7Zkc39" target="_blank" rel="noopener noreferrer"
+            class="map-interactive-badge" title="Open location in Google Maps">
+            <span class="badge-pulse-dot"></span>
+            <span>Open in Google Maps ↗</span>
+          </a>
+
+          <!-- Layer 1: Leaflet Dark Interactive Map -->
+          <div id="dark-map" class="map-layer" title="Click anywhere to open in Google Maps"></div>
+
+          <!-- Layer 2: Google Maps Embed Placeholder -->
+          <div id="google-maps-embed" class="map-layer google-embed-layer" style="display: none;">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.8267230193496!2d49.6406824!3d27.0195281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e35a1e87b251887%3A0xc5d89b7c685ad2d0!2sLa%20Noche%20Cafe!5e0!3m2!1sen!2ssa!4v1710000000000!5m2!1sen!2ssa"
+              width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg) contrast(1.1);"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="La Noche Cafe Google Maps Location">
+            </iframe>
+          </div>
+
+          <!-- Floating Map Bar -->
+          <div class="map-floating-overlay">
+            <div>
+              <p class="map-overlay-title">La Noche Café &amp; Roastery</p>
+              <p class="map-overlay-sub">Al Danah District, Al Jubail &bull; Open until 12:00 AM</p>
+            </div>
+            <a href="https://maps.app.goo.gl/QX2qGQZTz1Z7Zkc39" target="_blank" rel="noopener noreferrer"
+              class="btn btn-terracotta magnetic-btn" style="font-size: 0.78rem; padding: 0.65rem 1.2rem;">
+              <span>Get Directions</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SITE FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <!-- Brand Summary Column -->
+        <div class="footer-brand-col">
+          <a href="#hero" class="footer-brand-lockup" aria-label="La Noche Home">
+            <div class="footer-logo-wrap">
+              <img src="images/logo.png" alt="La Noche Coffee Logo" class="footer-logo-img">
+            </div>
+            <div>
+              <span class="brand-wordmark" style="font-size: 1.85rem;">LA NOCHE</span>
+              <span class="brand-subtext" style="color: var(--color-terracotta);">Specialty Coffee &bull;
+                Roastery</span>
+            </div>
+          </a>
+          <p>
+            An artisanal nocturnal coffee sanctuary. Dedicated to micro-lot sourcing, contemplative spaces, live music,
+            and the sacred beauty of the late hours.
+          </p>
+          <div class="footer-social-row">
+            <!-- Instagram -->
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn magnetic-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <!-- Spotify Night Playlist -->
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn magnetic-btn" aria-label="Spotify Night Playlist">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.502 17.307c-.215.352-.676.463-1.028.248-2.819-1.722-6.368-2.111-10.548-1.157-.402.092-.801-.16-.893-.562-.092-.403.16-.802.562-.894 4.577-1.045 8.508-.598 11.659 1.337.352.215.463.676.248 1.028zm1.469-3.267c-.27.44-.848.578-1.288.308-3.228-1.984-8.149-2.557-11.968-1.398-.496.151-1.026-.134-1.177-.63-.151-.496.134-1.026.63-1.177 4.369-1.326 9.792-.685 13.504 1.609.44.27.578.848.309 1.288zm.126-3.41c-3.87-2.298-10.254-2.51-13.93-1.393-.593.18-1.223-.159-1.403-.752-.18-.593.159-1.223.752-1.403 4.227-1.283 11.272-1.036 15.727 1.609.533.316.708 1.008.392 1.541-.316.533-1.008.708-1.541.392z" />
+              </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer"
+              class="footer-social-btn magnetic-btn" aria-label="TikTok">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero" class="footer-link">Home Showcase</a></li>
+            <li><a href="#story" class="footer-link">Our Philosophy</a></li>
+            <li><a href="#menu" class="footer-link">Curated Menu</a></li>
+            <li><a href="#facilities" class="footer-link">Café Spaces</a></li>
+            <li><a href="#journal" class="footer-link">Roastery Journal</a></li>
+          </ul>
+        </div>
+
+        <!-- Spaces & Experiences -->
+        <div>
+          <h4 class="footer-col-title">Experiences</h4>
+          <ul class="footer-links-list">
+            <li><a href="#facilities" class="footer-link">Private Study Lounges</a></li>
+            <li><a href="#facilities" class="footer-link">Live Football Match Arena</a></li>
+            <li><a href="#facilities" class="footer-link">Vinyl &amp; Acoustic Stage</a></li>
+            <li><a href="#facilities" class="footer-link">Late-Night Starlit Patio</a></li>
+            <li><a href="#menu" class="footer-link">Single-Origin Geisha Bar</a></li>
+            <li><a href="#visit" class="footer-link">Valet &amp; Directions</a></li>
+          </ul>
+        </div>
+
+        <!-- Nocturne Guild Newsletter -->
+        <div>
+          <h4 class="footer-col-title">The Night Guild</h4>
+          <p
+            style="font-size: 0.84rem; color: var(--color-text-light-muted); line-height: 1.6; margin-bottom: 1.25rem;">
+            Receive secret tasting invitations, unannounced microlot releases, and private match screening schedules.
+          </p>
+          <form class="newsletter-form">
+            <div class="newsletter-input-group">
+              <input type="email" placeholder="Your email address" required class="newsletter-input"
+                aria-label="Email address">
+              <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <span>&copy; 2026 LA NOCHE Specialty Coffee &amp; Roastery. Crafted for the night.</span>
+        <span>Open Daily 6:00 PM – 12:00 AM &bull; Al Danah, Al Jubail</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       FLOATING WHATSAPP ACTION BUTTON & CONCIERGE POPUP
+       ====================================================================== -->
+  <aside class="floating-whatsapp-wrap" aria-label="Direct WhatsApp Concierge">
+    <!-- Concierge Interactive Popup Dialog -->
+    <div class="whatsapp-popup-card">
+      <div class="popup-header">
+        <div class="popup-header-title">
+          <img src="images/logo.png" alt="La Noche Logo" class="popup-brand-logo">
+          <span>La Noche Concierge</span>
+        </div>
+        <button class="popup-close-btn" aria-label="Close Concierge">&times;</button>
+      </div>
+
+      <p class="popup-body-text">
+        Welcome to La Noche. How may our nocturnal concierge assist you this evening?
+      </p>
+
+      <div class="popup-quick-options">
+        <button class="popup-quick-btn" data-intent="table">
+          <span>Reserve a Table Tonight</span>
+          <span>&rarr;</span>
+        </button>
+        <button class="popup-quick-btn" data-intent="room">
+          <span>Book Private Study Lounge</span>
+          <span>&rarr;</span>
+        </button>
+        <button class="popup-quick-btn" data-intent="arena">
+          <span>Reserve Match Arena Seats</span>
+          <span>&rarr;</span>
+        </button>
+        <button class="popup-quick-btn" data-intent="location">
+          <span>Directions &amp; Valet Info</span>
+          <span>&rarr;</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating Trigger Button with Pulsing Wave Ring -->
+    <button class="floating-whatsapp-btn magnetic-btn" aria-label="Open WhatsApp Concierge">
+      <div class="whatsapp-pulse-ring"></div>
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.301-.15-1.78-.878-2.056-.979-.276-.1-.476-.15-.676.15s-.777.98-.952 1.18c-.176.201-.351.226-.652.075s-1.27-.468-2.42-1.493c-.895-.798-1.5-1.784-1.675-2.085s-.019-.464.132-.614c.135-.135.301-.351.451-.527.151-.176.201-.301.301-.501s.05-.376-.025-.527c-.075-.15-.676-1.629-.927-2.231-.244-.587-.492-.507-.676-.516l-.576-.01c-.2 0-.527.075-.802.376s-1.053 1.028-1.053 2.508 1.078 2.909 1.229 3.11c.15.2 2.122 3.24 5.141 4.544.718.311 1.278.497 1.715.636.721.23 1.378.197 1.897.12.578-.087 1.78-.727 2.03-1.429.251-.702.251-1.303.176-1.429-.076-.126-.276-.201-.577-.351z" />
+      </svg>
+    </button>
+  </aside>
+
+  <!-- ======================================================================
+       INTERACTIVE MODAL OVERLAY (QUICK VIEW / ARTISANAL NOTES)
+       ====================================================================== -->
+  <div class="modal-backdrop" aria-hidden="true" role="dialog">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" aria-label="Close dialog">&times;</button>
+      <div class="modal-body">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-notice" role="alert"></div>
+
+  <!-- ======================================================================
+       SCRIPTS: LENIS (SMOOTH SCROLL), LEAFLET (MAP), & MAIN ENGINE
+       ====================================================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

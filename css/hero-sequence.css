@@ -1,0 +1,361 @@
+/* ==========================================================================
+   LA NOCHE — HERO IMAGE SEQUENCE  (split layout: text left / canvas right)
+   ========================================================================== */
+
+/* ── Wrapper: provides scroll height for the sticky pin ───────── */
+#hero-sequence-wrapper {
+  position: relative;
+  width: 100%;
+  /* Height set by JS: viewportH × SCROLL_MULTIPLIER */
+  background: #07090B;
+}
+
+/* ── Sticky stage: full viewport, never scrolls itself ────────── */
+#hero-canvas-stage {
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #07090B;   /* deep nocturnal black — shared by both columns */
+  display: flex;
+  align-items: stretch;
+}
+
+/* ================================================================
+   LEFT COLUMN — Text panel
+   ================================================================ */
+.hseq-text-panel {
+  position: relative;
+  z-index: 10;
+  flex: 0 0 42%;
+  max-width: 42%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 3.5rem 0 5.5rem;
+  /* subtle ambient noise so it doesn't look flat */
+  background: linear-gradient(
+    135deg,
+    rgba(28, 20, 14, 0.0) 0%,
+    rgba(18, 16, 14, 0.0) 100%
+  );
+}
+
+/* Status pill */
+.hseq-status-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1.6rem;
+}
+
+.hseq-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #B86B35;
+  box-shadow: 0 0 10px rgba(184, 107, 53, 0.9);
+  animation: hseq-pulse 2s ease-in-out infinite;
+}
+
+@keyframes hseq-pulse {
+  0%, 100% { box-shadow: 0 0 8px  rgba(184, 107, 53, 0.9); }
+  50%       { box-shadow: 0 0 18px rgba(184, 107, 53, 1.0); }
+}
+
+.hseq-status-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #B86B35;
+}
+
+/* Wordmark */
+.hseq-wordmark {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  line-height: 1.0;
+  color: #F7F4EF;
+  margin-bottom: 0.5rem;
+  white-space: nowrap;
+}
+
+/* Sub-label */
+.hseq-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(215, 207, 193, 0.5);
+  margin-bottom: 2rem;
+}
+
+/* Divider */
+.hseq-divider {
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, #B86B35, transparent);
+  margin-bottom: 2rem;
+}
+
+/* Hours block */
+.hseq-hours-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 2rem;
+}
+
+.hseq-hours-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(184, 107, 53, 0.75);
+}
+
+.hseq-hours-time {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.5rem, 2.8vw, 2.4rem);
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: #F7F4EF;
+  line-height: 1.1;
+}
+
+.hseq-hours-time em {
+  font-style: normal;
+  font-size: 0.65em;
+  color: rgba(215, 207, 193, 0.6);
+  vertical-align: super;
+  letter-spacing: 0.08em;
+}
+
+.hseq-hours-days {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.6rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: rgba(215, 207, 193, 0.4);
+  text-transform: uppercase;
+}
+
+/* Tagline */
+.hseq-tagline {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+  font-weight: 400;
+  font-style: italic;
+  color: rgba(215, 207, 193, 0.5);
+  line-height: 1.65;
+  margin-bottom: 2.5rem;
+}
+
+/* CTA */
+.hseq-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.6rem;
+  border: 1px solid rgba(184, 107, 53, 0.45);
+  border-radius: 2px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(215, 207, 193, 0.8);
+  text-decoration: none;
+  transition: border-color 0.3s ease, color 0.3s ease,
+              background 0.3s ease;
+  align-self: flex-start;
+}
+
+.hseq-cta:hover {
+  border-color: #B86B35;
+  color: #F7F4EF;
+  background: rgba(184, 107, 53, 0.1);
+}
+
+/* ================================================================
+   RIGHT COLUMN — Canvas area
+   ================================================================ */
+.hseq-canvas-col {
+  position: relative;
+  flex: 1 1 0;
+  overflow: hidden;
+}
+
+/* The canvas fills the right column */
+#hero-seq-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  /* Width/height set by JS using column dimensions + devicePixelRatio */
+}
+
+/* ── Left feather: seamlessly blends image into the dark panel ── */
+.hseq-feather-left {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  background: linear-gradient(
+    to right,
+    #07090B 0%,
+    rgba(7, 9, 11, 0.85) 16%,
+    rgba(7, 9, 11, 0.35) 35%,
+    transparent 58%
+  );
+}
+
+/* ── Vignette: soft dark edge all around ────────────────────────  */
+.hseq-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  background: radial-gradient(
+    ellipse at 60% 50%,
+    transparent 38%,
+    rgba(7, 9, 11, 0.4) 68%,
+    rgba(7, 9, 11, 0.85) 100%
+  );
+}
+
+/* ── Warm amber backlight glow ──────────────────────────────────  */
+.hseq-backlight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  mix-blend-mode: screen;
+  background: radial-gradient(
+    ellipse 55% 50% at 60% 55%,
+    rgba(184, 107, 53, 0.08) 0%,
+    transparent 70%
+  );
+}
+
+/* ================================================================
+   HUD OVERLAYS
+   ================================================================ */
+
+/* Progress bar — bottom left of text panel */
+.hseq-progress-track {
+  position: absolute;
+  bottom: 2.4rem;
+  left: 5.5rem;
+  width: 100px;
+  height: 1.5px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  z-index: 20;
+  overflow: hidden;
+}
+
+.hseq-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #B86B35, #D4A054);
+  border-radius: 2px;
+  transition: width 0.05s linear;
+  will-change: width;
+}
+
+/* Swipe hint — bottom right corner */
+.hseq-swipe-hint {
+  position: absolute;
+  bottom: 2.2rem;
+  right: 2.2rem;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+.hseq-swipe-hint.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hseq-swipe-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.hseq-swipe-arrow {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.4);
+  animation: hseq-arrow-bounce 1.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  display: block;
+  line-height: 1;
+}
+
+@keyframes hseq-arrow-bounce {
+  0%, 100% { transform: translateY(0);   opacity: 0.4; }
+  50%       { transform: translateY(6px); opacity: 0.9; }
+}
+
+/* ================================================================
+   MOBILE — stack vertically
+   ================================================================ */
+@media (max-width: 768px) {
+  #hero-canvas-stage {
+    flex-direction: column;
+  }
+
+  .hseq-text-panel {
+    flex: 0 0 auto;
+    max-width: 100%;
+    padding: 5rem 1.8rem 2rem;
+    justify-content: flex-end;
+  }
+
+  .hseq-wordmark {
+    font-size: 2.4rem;
+  }
+
+  .hseq-hours-time {
+    font-size: 1.5rem;
+  }
+
+  .hseq-canvas-col {
+    flex: 1 1 0;
+  }
+
+  .hseq-feather-left {
+    background: linear-gradient(
+      to bottom,
+      #07090B 0%,
+      rgba(7, 9, 11, 0.6) 20%,
+      transparent 50%
+    );
+  }
+
+  .hseq-progress-track {
+    left: 1.4rem;
+    bottom: 1.4rem;
+    width: 70px;
+  }
+
+  .hseq-swipe-hint {
+    right: 1.4rem;
+    bottom: 1.4rem;
+  }
+}
